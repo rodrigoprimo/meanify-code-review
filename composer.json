@@ -1,7 +1,7 @@
 {
   "name": "meanify-co/meanify-code-review",
   "description": "Code quality tools and sniffs used by Meanify",
-  "type": "library",
+  "type": "phpcodesniffer-standard",
   "license": "MIT",
   "authors": [
     {
